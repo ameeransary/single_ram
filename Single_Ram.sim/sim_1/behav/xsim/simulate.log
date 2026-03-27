@@ -1,0 +1,4 @@
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+Dout=65298
+$finish called at time : 120 ns : File "D:/Vivado/Single_Ram/Single_Ram.srcs/sim_1/new/RAM_TB.v" Line 50
